@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+
+.container {
+    max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+
+.site-header {
+  margin-bottom: 40px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-list {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar-link {
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+}
+
+
+.hero-list {
+  list-style: none;
+  display: flex;
+  overflow-x: scroll;
+}
+
+.hero-item {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.hero {
+  margin-top: 20px;
+}
